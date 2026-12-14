@@ -1,0 +1,16 @@
+numpy 
+pandas
+scipy
+scikit-learn
+scikit-image
+matplotlib
+seaborn
+configargparse
+pyyaml
+valideer
+scanpy 
+anndata
+tqdm
+tables
+torch<2.0
+cellbender
